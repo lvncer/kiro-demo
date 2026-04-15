@@ -1,10 +1,10 @@
 'use client'
 
-import { useCallback } from 'react'
+import { useCallback, type ReactElement } from 'react'
 import { useKiroInstances } from '../hooks/useKiroInstance'
 import KiroCharacter from './KiroCharacter'
 
-export default function KiroSwimmer(): JSX.Element {
+export default function KiroSwimmer(): ReactElement {
   const { instances, addKiro, updateInstance, removeInstance } = useKiroInstances()
 
   const handleAnimationEnd = useCallback((id: number) => {
